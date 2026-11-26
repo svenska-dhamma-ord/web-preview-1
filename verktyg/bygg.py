@@ -435,17 +435,6 @@ def om(poster, dpd):
 <li>Sortering (alfabetiskt, kategori och avsnitt, nivå, pali-ord) och sökning. Sökningen fungerar med och utan diakritiska tecken, och behandlar ṁ och ṃ som samma bokstav.</li>
 </ul>
 
-<h2>Vad som kommer senare</h2>
-<p>Det här är en avskalad version. Det som inte är med än tas in i senare versioner, efter att gruppen har godkänt det: Del II i arbetsdokumentet, vokabulärens övriga språk, uttal (IPA), språkdata och skriftformer, DPD:s flikar (grammatik, exempel, böjning och mer), jämförelser mellan olika sätt att ordna datan och sätt att diskutera direkt på sidan.</p>
-
-<h2>Så deltar du på GitHub</h2>
-<p>Sidan och datan ligger på GitHub, i <a href="https://github.com/{REPO}" rel="noopener">repot {REPO.split('/')[1]}</a>. Du behöver inget konto för att läsa. För att skriva behöver du ett GitHub-konto.</p>
-<ol>
-<li>Öppna fliken <strong>Discussions</strong> i repot: <a href="https://github.com/{REPO}/discussions" rel="noopener">github.com/{REPO}/discussions</a>.</li>
-<li>Läs det första inlägget och svara på frågorna där.</li>
-<li>Vill du skriva om ett visst ord, klistra in ordets adress i ditt svar. Adressen får du från webbläsarens adressfält när du är på ordets sida.</li>
-</ol>
-
 <h2>Källor</h2>
 <ul>
 <li><strong>Förslagen</strong> kommer från arbetsdokumentet i Google Docs (Svenska Dhamma-Ord, arbetsdokument 1.0). Orden är desamma som i dokumentet, utom att förslagen i vokabulären börjar med stor bokstav. Initialerna i kommentarerna är medarbetarnas.</li>
