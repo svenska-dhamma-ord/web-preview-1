@@ -1,0 +1,119 @@
+/* Typsnittet ligger lokalt, så att sidorna fungerar offline. */
+@font-face { font-family: "Gentium Book Plus"; src: url("typsnitt/GentiumBookPlus-regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Gentium Book Plus"; src: url("typsnitt/GentiumBookPlus-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Gentium Book Plus"; src: url("typsnitt/GentiumBookPlus-bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+/* Layout: en smal läskolumn under en enkel navigeringsrad; kommentarer som avsatta marginalanteckningar. */
+:root {
+  --bakgrund: #f3f4f1;
+  --yta: #e7e9e3;
+  --text: #1d2321;
+  --dampad: #5b625e;
+  --linje: #cfd3cc;
+  --skog: #2c5a4b;          /* accent: länkar, aktiv flik */
+  --ockra: #8a5d16;         /* kommentarer från Google Docs */
+  --ockra-yta: #f1e8d6;
+  --serif: "Gentium Book Plus", "Gentium Plus", "Noto Serif", Georgia, serif;
+  --sans: "Noto Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bakgrund: #151917; --yta: #1f2421; --text: #e4e7e2; --dampad: #a2aaa5; --linje: #343b37;
+    --skog: #8cc4ae; --ockra: #e0b46a; --ockra-yta: #2a2418; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bakgrund: #151917; --yta: #1f2421; --text: #e4e7e2; --dampad: #a2aaa5; --linje: #343b37;
+  --skog: #8cc4ae; --ockra: #e0b46a; --ockra-yta: #2a2418; color-scheme: dark;
+}
+
+body { background: var(--bakgrund); color: var(--text); font: 1.0625rem/1.6 var(--serif); margin: 0; }
+.innre { max-width: 44rem; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+a { color: var(--skog); text-underline-offset: 0.15em; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--skog); outline-offset: 2px; }
+h1, h2, h3, h4 { text-wrap: balance; line-height: 1.25; }
+h1 { font-size: 2rem; margin: 1.5rem 0 1rem; }
+h2 { font-size: 1.4rem; margin: 2.2rem 0 0.6rem; }
+h3 { font-size: 1.15rem; margin: 1.6rem 0 0.4rem; }
+h4, h5 { font-size: 1rem; margin: 1.2rem 0 0.3rem; }
+code { font: 0.85em var(--mono); background: var(--yta); padding: 0.05em 0.3em; border-radius: 3px; }
+pre { background: var(--yta); padding: 0.8rem 1rem; overflow-x: auto; border-radius: 4px; }
+pre code { background: none; padding: 0; }
+hr { border: 0; border-top: 1px solid var(--linje); margin: 2rem 0; }
+
+/* Navigering */
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bakgrund); }
+.topp { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bakgrund); border-bottom: 1px solid var(--linje); }
+.topp .innre { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.4rem 1.2rem; padding-block: 0.7rem; }
+.marke { font: 700 1rem var(--serif); color: var(--text); text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; }
+svg.hornlogo { height: 2.6rem; width: auto; flex: none; }
+svg.startlogo { display: block; width: 8.5rem; height: auto; margin: 1.6rem 0 0.4rem; color: var(--text); }
+.topp .innre { align-items: center; }
+.topp nav { display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; font: 0.85rem var(--sans); }
+.topp nav a { color: var(--dampad); text-decoration: none; padding-block: 0.15rem; border-bottom: 2px solid transparent; }
+.topp nav a:hover { color: var(--text); }
+.topp nav a[aria-current="page"] { color: var(--skog); border-bottom-color: var(--skog); }
+main { padding-block: 0.5rem 2rem; }
+footer { font: 0.8rem var(--sans); color: var(--dampad); border-top: 1px solid var(--linje); padding-block: 1rem 2rem; }
+
+/* Dokument */
+.dok { min-width: 0; overflow-wrap: anywhere; }
+.dok img { max-width: 100%; height: auto; }
+.dok table { display: block; overflow-x: auto; border-collapse: collapse; font: 0.88rem/1.45 var(--sans); margin: 1rem 0; }
+.dok th, .dok td { border-bottom: 1px solid var(--linje); padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+.dok th { color: var(--dampad); font-weight: 600; }
+.dok blockquote { margin: 1rem 0; padding-left: 1rem; border-left: 3px solid var(--linje); color: var(--dampad); }
+.dok li + li { margin-top: 0.2rem; }
+.ingress { font: 0.9rem/1.5 var(--sans); color: var(--dampad); }
+.toc { background: var(--yta); border-radius: 6px; padding: 0.4rem 1.2rem 0.8rem; margin: 1rem 0 2rem; font: 0.9rem/1.5 var(--sans); }
+.toc h2 { font: 600 0.75rem var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--dampad); margin: 0.8rem 0 0.4rem; }
+.toc ol { margin: 0; padding-left: 1.3rem; }
+.ra h5 { font-style: italic; font-weight: 400; }
+
+/* Kommentarer från Google Docs */
+.dok blockquote.gd { font: 0.88rem/1.5 var(--sans); color: var(--text); background: var(--ockra-yta); border-left: 3px solid var(--ockra); border-radius: 0 6px 6px 0; padding: 0.6rem 0.9rem; margin: 0.8rem 0 1.2rem; }
+blockquote.gd p { margin: 0.35rem 0; }
+blockquote.gd p:first-child { font-size: 0.75rem; letter-spacing: 0.04em; color: var(--ockra); }
+blockquote.gd p:first-child strong { text-transform: uppercase; letter-spacing: 0.08em; }
+.dolj-kommentarer blockquote.gd { display: none; }
+#kommentarsknapp { margin-left: auto;
+  font: 600 0.78rem var(--sans); color: var(--ockra); background: var(--bakgrund); border: 1px solid var(--ockra); border-radius: 999px; padding: 0.35rem 0.8rem; cursor: pointer; }
+
+/* Startsidan */
+.vagar { display: grid; gap: 1rem; margin: 1.5rem 0 2rem; }
+.vag { display: grid; gap: 0.3rem; padding: 1rem 1.1rem; border: 1px solid var(--linje); border-radius: 8px; text-decoration: none; color: var(--text); }
+.vag:hover { border-color: var(--skog); }
+.vag strong { font-size: 1.2rem; color: var(--skog); }
+.vag span { font: 0.9rem/1.5 var(--sans); color: var(--dampad); }
+.vag .tal { font: 600 0.75rem var(--sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--dampad); font-variant-numeric: tabular-nums; }
+.pali { font-style: italic; }
+
+/* Prototypens sidor */
+.proto h1 { font-size: 1.9rem; }
+.proto dl.sv dt, .proto dl.former dt { font: 600 0.75rem var(--sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--dampad); margin-top: 0.7rem; }
+.proto dl.sv dd, .proto dl.former dd { margin: 0; }
+.proto .egna { font-size: 0.92rem; margin: 0.3rem 0 0.8rem 1rem; padding-left: 0.8rem; border-left: 2px solid var(--linje); }
+.proto .saknas, .proto .tom, .proto .meta, .proto .betydelse { color: var(--dampad); }
+.proto h1 .betydelse { font-size: 0.55em; font-weight: 400; }
+.proto .meta { font: 0.8rem var(--sans); margin-top: 2rem; }
+.proto details.dpd { margin: 1.5rem 0; padding: 0.5rem 0.9rem; border: 1px solid var(--linje); border-radius: 6px; font-family: var(--sans); font-size: 0.9rem; }
+.proto details.dpd summary { cursor: pointer; }
+.proto label { display: block; font: 600 0.75rem var(--sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--dampad); margin-top: 1rem; }
+.proto input[type=search] { width: 100%; box-sizing: border-box; font: 1.05rem var(--serif); padding: 0.55rem 0.7rem; color: var(--text); background: var(--bakgrund); border: 1px solid var(--linje); border-radius: 6px; }
+.proto blockquote { margin: 1rem 0; padding-left: 1rem; border-left: 3px solid var(--linje); color: var(--dampad); }
+
+/* DPD-rutan */
+.proto details.dpd[open] { background: var(--yta); }
+.proto details.dpd summary { font-weight: 600; }
+.proto .dpd-kort { display: block; font-weight: 400; color: var(--dampad); font-size: 0.85rem; margin-top: 0.15rem; }
+.proto dl.dpd-falt { display: grid; grid-template-columns: max-content 1fr; gap: 0.25rem 1rem; margin: 0.8rem 0; }
+.proto dl.dpd-falt dt { font: 600 0.75rem var(--sans); letter-spacing: 0.04em; text-transform: uppercase; color: var(--dampad); padding-top: 0.2rem; }
+.proto dl.dpd-falt dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.proto details.dpd h3 { font: 600 0.75rem var(--sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--dampad); margin: 1rem 0 0.3rem; }
+.proto details.dpd blockquote { font-family: var(--serif); font-size: 1rem; color: var(--text); margin: 0.3rem 0; }
+.proto .dpd-id, .proto .dpd-kalla { font-size: 0.8rem; color: var(--dampad); }
+.proto .dpd-andra { font-size: 0.88rem; padding-left: 1.2rem; }
+.proto .dpd-anm { font-size: 0.9rem; border-left: 3px solid var(--ockra); padding-left: 0.7rem; }
+
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+@media (min-width: 40rem) { .vagar { grid-template-columns: repeat(2, 1fr); } }

@@ -1,0 +1,1613 @@
+{
+ "kalla": "Digital Pāḷi Dictionary (DPD), https://www.dpdict.net/",
+ "licens": "CC BY-NC-SA 4.0",
+ "version": "dpd.db v0.4.20261026",
+ "hamtad": "2026-11-20",
+ "poster": {
+  "1478": {
+   "id": "1478",
+   "lemma_1": "añjali 1",
+   "pos": "masc",
+   "meaning_1": "palms placed together (as a token of respect)",
+   "meaning_2": "lifting of the folded hands as a token of reverence"
+  },
+  "1479": {
+   "id": "1479",
+   "lemma_1": "añjali 2",
+   "pos": "masc",
+   "meaning_1": "hands cupped together (to drink water or hold some item)"
+  },
+  "3544": {
+   "id": "3544",
+   "lemma_1": "anatta 1",
+   "pos": "adj",
+   "meaning_1": "impersonal; not oneself; non-subjective; not suitable to identify with; coreless; essenceless",
+   "meaning_2": "soul-less"
+  },
+  "3545": {
+   "id": "3545",
+   "lemma_1": "anatta 2",
+   "pos": "masc",
+   "meaning_1": "which is impersonal; non-self; not subject to identification"
+  },
+  "4127": {
+   "id": "4127",
+   "lemma_1": "anicca 1",
+   "pos": "adj",
+   "meaning_1": "impermanent; inconstant; not lasting; discontinuous; disordered; unstable; unreliable; irregular",
+   "meaning_2": "not stable, impermanent"
+  },
+  "4128": {
+   "id": "4128",
+   "lemma_1": "anicca 3",
+   "pos": "adj",
+   "meaning_1": "rare; irregular; unusual"
+  },
+  "5059": {
+   "id": "5059",
+   "lemma_1": "anumodanā 1",
+   "pos": "fem",
+   "meaning_1": "rejoicing in the merit (of); appreciating; giving thanks",
+   "meaning_2": "appreciation; thanksgiving"
+  },
+  "5060": {
+   "id": "5060",
+   "lemma_1": "anumodanā 2",
+   "pos": "fem",
+   "meaning_2": "transference of merit"
+  },
+  "5708": {
+   "id": "5708",
+   "lemma_1": "antaravāsaka",
+   "pos": "masc",
+   "meaning_1": "inner robe; underrobe",
+   "meaning_2": "inner garment"
+  },
+  "7763": {
+   "id": "7763",
+   "lemma_1": "abhidhammapiṭaka",
+   "pos": "nt",
+   "meaning_1": "basket of the 'higher' doctrine; third collection of books in the Tipiṭaka",
+   "meaning_2": "collection of psycho-philosophical treatises"
+  },
+  "8815": {
+   "id": "8815",
+   "lemma_1": "ayya 1",
+   "pos": "masc",
+   "meaning_1": "master; noble; gentleman; sir",
+   "meaning_2": "gentleman, lord, master"
+  },
+  "8816": {
+   "id": "8816",
+   "lemma_1": "ayya 2",
+   "pos": "adj",
+   "meaning_2": "noble"
+  },
+  "10520": {
+   "id": "10520",
+   "lemma_1": "avijjā",
+   "pos": "fem",
+   "meaning_1": "ignorance; illusion; not knowing; not understanding",
+   "meaning_2": "ignorance"
+  },
+  "10551": {
+   "id": "10551",
+   "lemma_1": "avijjāsava",
+   "pos": "masc",
+   "meaning_1": "effluent of ignorance"
+  },
+  "11288": {
+   "id": "11288",
+   "lemma_1": "ācariya 1",
+   "pos": "masc",
+   "meaning_1": "teacher; religious leader",
+   "meaning_2": "teacher"
+  },
+  "11289": {
+   "id": "11289",
+   "lemma_1": "ācariya 2",
+   "pos": "masc",
+   "meaning_1": "(vinaya) preceptor; teacher",
+   "meaning_2": "teacher"
+  },
+  "11290": {
+   "id": "11290",
+   "lemma_1": "ācariya 3",
+   "pos": "masc",
+   "meaning_1": "trainer; teacher",
+   "meaning_2": "teacher"
+  },
+  "14706": {
+   "id": "14706",
+   "lemma_1": "uttarāsaṅga",
+   "pos": "masc",
+   "meaning_1": "upper robe",
+   "meaning_2": "upper robe"
+  },
+  "15178": {
+   "id": "15178",
+   "lemma_1": "uddhaccakukkucca",
+   "pos": "nt",
+   "meaning_1": "restlessness and uneasiness; agitation and anxiety"
+  },
+  "16129": {
+   "id": "16129",
+   "lemma_1": "upasampadā 1",
+   "pos": "fem",
+   "meaning_1": "undertaking; taking up (of)"
+  },
+  "16130": {
+   "id": "16130",
+   "lemma_1": "upasampadā 2",
+   "pos": "fem",
+   "meaning_1": "(vinaya) higher ordination as monastic",
+   "meaning_2": "higher ordination of a monk"
+  },
+  "16315": {
+   "id": "16315",
+   "lemma_1": "upādāna 1",
+   "pos": "nt",
+   "meaning_1": "fuel (for fire)",
+   "meaning_2": "fuel"
+  },
+  "16316": {
+   "id": "16316",
+   "lemma_1": "upādāna 2",
+   "pos": "nt",
+   "meaning_1": "grasping; clinging; acquiring; appropriating; taking possession; identifying",
+   "meaning_2": "grasping, attachment"
+  },
+  "16317": {
+   "id": "16317",
+   "lemma_1": "upādāna 3",
+   "pos": "adj",
+   "meaning_1": "with fuel; having fuel"
+  },
+  "16404": {
+   "id": "16404",
+   "lemma_1": "upāsaka",
+   "pos": "masc",
+   "meaning_1": "lay disciple; lay devotee",
+   "meaning_2": "lay devotee, who comes near"
+  },
+  "16449": {
+   "id": "16449",
+   "lemma_1": "upekkhā",
+   "pos": "fem",
+   "meaning_1": "looking on; mental poise; mental balance; equanimity; equipoise; non-reactivity",
+   "meaning_2": "neutrality, equanimity, indifference"
+  },
+  "16502": {
+   "id": "16502",
+   "lemma_1": "uposatha 1",
+   "pos": "masc",
+   "meaning_1": "full moon or new moon observance day",
+   "meaning_2": "Sabbath day, observance of 8 precepts, biweekly recitation of the Vinaya rules by a chapter of Buddhist monks"
+  },
+  "16503": {
+   "id": "16503",
+   "lemma_1": "uposatha 2",
+   "pos": "masc",
+   "meaning_1": "observance day ceremony",
+   "meaning_2": "Sabbath day, observance of 8 precepts, biweekly recitation of the Vinaya rules by a chapter of Buddhist monks"
+  },
+  "19087": {
+   "id": "19087",
+   "lemma_1": "ovāda 1",
+   "pos": "masc",
+   "meaning_1": "advice; instruction; encouragement; exhortation",
+   "meaning_2": "advice, exhortation, instruction"
+  },
+  "20529": {
+   "id": "20529",
+   "lemma_1": "karuṇā",
+   "pos": "fem",
+   "meaning_1": "compassion; sympathy; kindness (towards unfortunate beings)",
+   "meaning_2": "compassion, pity"
+  },
+  "20982": {
+   "id": "20982",
+   "lemma_1": "kāmacchanda",
+   "pos": "masc",
+   "meaning_1": "interest in sensual pleasure; sensual desire; sensual impulse (for)",
+   "meaning_2": "attachment to sensual pleasure"
+  },
+  "20990": {
+   "id": "20990",
+   "lemma_1": "kāmataṇhā",
+   "pos": "fem",
+   "meaning_1": "craving for sensual pleasure",
+   "meaning_2": "thirst after sensual pleasure"
+  },
+  "21094": {
+   "id": "21094",
+   "lemma_1": "kāmāsava",
+   "pos": "masc",
+   "meaning_1": "effluent of sensual pleasure; oozing sensual desire"
+  },
+  "21261": {
+   "id": "21261",
+   "lemma_1": "kāyānupassanā",
+   "pos": "fem",
+   "meaning_1": "following the body; body contemplation; observing the body",
+   "meaning_2": "contemplation of the body"
+  },
+  "21877": {
+   "id": "21877",
+   "lemma_1": "kilesa 1",
+   "pos": "masc",
+   "meaning_1": "defilement; impurity; unwholesome mental state",
+   "meaning_2": "passion, lust, depravity, impurity"
+  },
+  "21878": {
+   "id": "21878",
+   "lemma_1": "kilesa 2",
+   "pos": "nt",
+   "meaning_1": "defilement; impurity; unwholesome mental state"
+  },
+  "22204": {
+   "id": "22204",
+   "lemma_1": "kuṭi 1",
+   "pos": "fem",
+   "meaning_1": "hut; cabin; simple monastic dwelling",
+   "meaning_2": "hut"
+  },
+  "25782": {
+   "id": "25782",
+   "lemma_1": "caṅkama 1",
+   "pos": "masc",
+   "meaning_1": "walking meditation; walking up and down (in meditation)",
+   "meaning_2": "walking up and down"
+  },
+  "25783": {
+   "id": "25783",
+   "lemma_1": "caṅkama 2",
+   "pos": "masc",
+   "meaning_1": "walking meditation path",
+   "meaning_2": "terraced walk"
+  },
+  "26681": {
+   "id": "26681",
+   "lemma_1": "cittānupassanā",
+   "pos": "fem",
+   "meaning_1": "following the mind; contemplating the mind; mind-watching",
+   "meaning_2": "critique of heart"
+  },
+  "27092": {
+   "id": "27092",
+   "lemma_1": "cetiya",
+   "pos": "nt",
+   "meaning_1": "pagoda; stupa; burial mound; shrine",
+   "meaning_2": "sepulchral monument, pagoda"
+  },
+  "28042": {
+   "id": "28042",
+   "lemma_1": "jarāmaraṇa",
+   "pos": "nt",
+   "meaning_1": "old age and death; ageing and dying"
+  },
+  "28209": {
+   "id": "28209",
+   "lemma_1": "jāti 1",
+   "pos": "fem",
+   "meaning_1": "birth; rebirth; conception",
+   "meaning_2": "birth, rebirth"
+  },
+  "28210": {
+   "id": "28210",
+   "lemma_1": "jāti 2",
+   "pos": "fem",
+   "meaning_1": "class; caste; social status",
+   "meaning_2": "race, nation, genealogy"
+  },
+  "28211": {
+   "id": "28211",
+   "lemma_1": "jāti 3",
+   "pos": "fem",
+   "meaning_1": "age; years"
+  },
+  "28212": {
+   "id": "28212",
+   "lemma_1": "jāti 4",
+   "pos": "fem",
+   "meaning_1": "type; kind; category (of)",
+   "meaning_2": "sort of, kind of"
+  },
+  "28748": {
+   "id": "28748",
+   "lemma_1": "jhāna 1",
+   "pos": "nt",
+   "meaning_1": "state of deep meditative calm",
+   "meaning_2": "concentration of mind, meditation (on a religious subject)"
+  },
+  "28749": {
+   "id": "28749",
+   "lemma_1": "jhāna 2",
+   "pos": "nt",
+   "meaning_1": "meditation; stage of meditation"
+  },
+  "28750": {
+   "id": "28750",
+   "lemma_1": "jhāna 3",
+   "pos": "adj",
+   "meaning_1": "having meditation; related to meditation"
+  },
+  "31516": {
+   "id": "31516",
+   "lemma_1": "thīnamiddha",
+   "pos": "nt",
+   "meaning_1": "dullness and drowsiness; sloth and torpor; rigidity and lethargy"
+  },
+  "31610": {
+   "id": "31610",
+   "lemma_1": "thera 1.1",
+   "pos": "adj",
+   "meaning_1": "old; elderly; senior",
+   "meaning_2": "old, elder"
+  },
+  "31611": {
+   "id": "31611",
+   "lemma_1": "thera 1.2",
+   "pos": "masc",
+   "meaning_1": "elder; senior monk; monastic of ten or more years standing",
+   "meaning_2": "elder, senior, monk who has spent 10 years from his upasampadā"
+  },
+  "31612": {
+   "id": "31612",
+   "lemma_1": "thera 1.3",
+   "pos": "adj",
+   "meaning_1": "firm; solid; stable"
+  },
+  "32309": {
+   "id": "32309",
+   "lemma_1": "dāyaka 1",
+   "pos": "masc",
+   "meaning_1": "giver; donor; sponsor (of)",
+   "meaning_2": "giver, supporter"
+  },
+  "32310": {
+   "id": "32310",
+   "lemma_1": "dāyaka 2",
+   "pos": "adj",
+   "meaning_1": "giving; offering; providing"
+  },
+  "32875": {
+   "id": "32875",
+   "lemma_1": "dukkha 1",
+   "pos": "adj",
+   "meaning_1": "uncomfortable; unpleasant"
+  },
+  "32876": {
+   "id": "32876",
+   "lemma_1": "dukkha 2",
+   "pos": "adj",
+   "meaning_1": "painful"
+  },
+  "32877": {
+   "id": "32877",
+   "lemma_1": "dukkha 3",
+   "pos": "nt",
+   "meaning_1": "discomfort; suffering; unease; unpleasantness; something unsatisfactory; trouble; a bummer; stress",
+   "meaning_2": "suffering, misery, agony, discomfort"
+  },
+  "32878": {
+   "id": "32878",
+   "lemma_1": "dukkha 4",
+   "pos": "nt",
+   "meaning_1": "pain; physical discomfort",
+   "meaning_2": "pain"
+  },
+  "33966": {
+   "id": "33966",
+   "lemma_1": "desanā 1",
+   "pos": "fem",
+   "meaning_1": "teaching; discourse; explaining",
+   "meaning_2": "discourse, sermon, preaching"
+  },
+  "33967": {
+   "id": "33967",
+   "lemma_1": "desanā 2",
+   "pos": "fem",
+   "meaning_1": "(vinaya) confessing; admitting"
+  },
+  "33968": {
+   "id": "33968",
+   "lemma_1": "desanā 3",
+   "pos": "fem",
+   "meaning_1": "(vinaya) appointing; allocating; indicating; designating; showing"
+  },
+  "33969": {
+   "id": "33969",
+   "lemma_1": "desanā 4",
+   "pos": "fem",
+   "meaning_1": "example; illustration",
+   "meaning_2": "illustration; exposition"
+  },
+  "34211": {
+   "id": "34211",
+   "lemma_1": "dosa 1.1",
+   "pos": "masc",
+   "meaning_1": "aversion; ill-will; hate; hatred",
+   "meaning_2": "anger"
+  },
+  "34212": {
+   "id": "34212",
+   "lemma_1": "dosa 2.1",
+   "pos": "masc",
+   "meaning_1": "fault; wrong; error",
+   "meaning_2": "fault"
+  },
+  "34213": {
+   "id": "34213",
+   "lemma_1": "dosa 2.2",
+   "pos": "masc",
+   "meaning_1": "defect; corruption; problem",
+   "meaning_2": "corrupting, defect"
+  },
+  "34214": {
+   "id": "34214",
+   "lemma_1": "dosa 2.3",
+   "pos": "adj",
+   "meaning_1": "angry; wrathful; malicious; upset"
+  },
+  "34216": {
+   "id": "34216",
+   "lemma_1": "dosa 2.6",
+   "pos": "masc",
+   "meaning_1": "(of the body) humour; elemental condition",
+   "meaning_2": "humour (of the body)"
+  },
+  "34626": {
+   "id": "34626",
+   "lemma_1": "dhamma 1.01",
+   "pos": "masc",
+   "meaning_1": "nature; character",
+   "meaning_2": "nature"
+  },
+  "34627": {
+   "id": "34627",
+   "lemma_1": "dhamma 1.02",
+   "pos": "masc",
+   "meaning_1": "quality; characteristic; trait; inherent quality"
+  },
+  "34628": {
+   "id": "34628",
+   "lemma_1": "dhamma 1.03",
+   "pos": "masc",
+   "meaning_1": "teaching; discourse; doctrine",
+   "meaning_2": "doctrine"
+  },
+  "34629": {
+   "id": "34629",
+   "lemma_1": "dhamma 1.04",
+   "pos": "masc",
+   "meaning_1": "mental phenomena; thoughts"
+  },
+  "34630": {
+   "id": "34630",
+   "lemma_1": "dhamma 1.05",
+   "pos": "masc",
+   "meaning_1": "mental states"
+  },
+  "34631": {
+   "id": "34631",
+   "lemma_1": "dhamma 1.06",
+   "pos": "masc",
+   "meaning_1": "matter; thing; phenomenon"
+  },
+  "34632": {
+   "id": "34632",
+   "lemma_1": "dhamma 1.07",
+   "pos": "masc",
+   "meaning_1": "truth; reality; principle; truth behind the teaching",
+   "meaning_2": "truth, Dhamma"
+  },
+  "34633": {
+   "id": "34633",
+   "lemma_1": "dhamma 1.08",
+   "pos": "masc",
+   "meaning_1": "virtue; moral behaviour",
+   "meaning_2": "morality, good conduct"
+  },
+  "34634": {
+   "id": "34634",
+   "lemma_1": "dhamma 1.09",
+   "pos": "masc",
+   "meaning_1": "law; case; rule; legal process"
+  },
+  "34635": {
+   "id": "34635",
+   "lemma_1": "dhamma 1.10",
+   "pos": "adj",
+   "meaning_1": "of such nature; liable (to); prone (to); destined (for)"
+  },
+  "34637": {
+   "id": "34637",
+   "lemma_1": "dhamma 1.12",
+   "pos": "nt",
+   "meaning_1": "teaching; discourse; doctrine"
+  },
+  "34638": {
+   "id": "34638",
+   "lemma_1": "dhamma 1.13",
+   "pos": "masc",
+   "meaning_1": "religion"
+  },
+  "34639": {
+   "id": "34639",
+   "lemma_1": "dhamma 1.14",
+   "pos": "masc",
+   "meaning_1": "act; practice",
+   "meaning_2": "act; practice"
+  },
+  "34640": {
+   "id": "34640",
+   "lemma_1": "dhamma 1.15",
+   "pos": "masc",
+   "meaning_1": "duty; obligation"
+  },
+  "34910": {
+   "id": "34910",
+   "lemma_1": "dhammavicaya",
+   "pos": "masc",
+   "meaning_1": "investigation of reality; examining states; analysing the teaching",
+   "meaning_2": "investigation of doctrine"
+  },
+  "34954": {
+   "id": "34954",
+   "lemma_1": "dhammānupassanā",
+   "pos": "fem",
+   "meaning_1": "following mental phenomena; contemplating qualia",
+   "meaning_2": "contemplation of mind-objects"
+  },
+  "36456": {
+   "id": "36456",
+   "lemma_1": "nāmarūpa 1",
+   "pos": "nt",
+   "meaning_1": "name and form; naming and materiality; mental and physical phenomena; mental and physical objects of consciousness"
+  },
+  "36457": {
+   "id": "36457",
+   "lemma_1": "nāmarūpa 2",
+   "pos": "nt",
+   "meaning_2": "term for 5 khandhas as used in the Commentaries"
+  },
+  "38097": {
+   "id": "38097",
+   "lemma_1": "nirodha",
+   "pos": "masc",
+   "meaning_1": "ending; cessation; termination; finishing (of)",
+   "meaning_2": "cessation, final truth"
+  },
+  "39994": {
+   "id": "39994",
+   "lemma_1": "paññā 1",
+   "pos": "fem",
+   "meaning_1": "wisdom; knowledge; understanding; insight; distinctive knowledge",
+   "meaning_2": "wisdom, knowledge, insight"
+  },
+  "39995": {
+   "id": "39995",
+   "lemma_1": "paññā 2",
+   "pos": "fem",
+   "meaning_1": "with wisdom; with intelligence; with understanding"
+  },
+  "42489": {
+   "id": "42489",
+   "lemma_1": "pabbajja",
+   "pos": "ger",
+   "meaning_1": "ordaining as a monastic; renouncing the household life",
+   "meaning_2": "ordaining; renouncing"
+  },
+  "43492": {
+   "id": "43492",
+   "lemma_1": "paritta 1.1",
+   "pos": "pp",
+   "meaning_1": "little; small; tiny",
+   "meaning_2": "small, insignificant, little"
+  },
+  "43493": {
+   "id": "43493",
+   "lemma_1": "paritta 1.2",
+   "pos": "pp",
+   "meaning_1": "small minded; mean; (comm) with few good qualities"
+  },
+  "43494": {
+   "id": "43494",
+   "lemma_1": "paritta 2.1",
+   "pos": "nt",
+   "meaning_1": "protection; safeguarding (against); shielding (from)",
+   "meaning_2": "protection"
+  },
+  "43495": {
+   "id": "43495",
+   "lemma_1": "paritta 2.2",
+   "pos": "nt",
+   "meaning_2": "protective charm"
+  },
+  "44749": {
+   "id": "44749",
+   "lemma_1": "passaddhi",
+   "pos": "fem",
+   "meaning_1": "calm; tranquillity; peace; stillness; serenity",
+   "meaning_2": "calmness, tranquillity, serenity"
+  },
+  "44913": {
+   "id": "44913",
+   "lemma_1": "pavāraṇā 1",
+   "pos": "fem",
+   "meaning_1": "invitation; offer",
+   "meaning_2": "invitation"
+  },
+  "44914": {
+   "id": "44914",
+   "lemma_1": "pavāraṇā 2",
+   "pos": "fem",
+   "meaning_1": "(vinaya) invitation ceremony at the end of the rains retreat",
+   "meaning_2": "ceremony at the rainy retreat"
+  },
+  "45327": {
+   "id": "45327",
+   "lemma_1": "pāṭimokkha",
+   "pos": "masc",
+   "meaning_1": "(vinaya) precepts for Buddhist monastics",
+   "meaning_2": "disciplinary code; precepts; training rules; lit. leading to freedom"
+  },
+  "46048": {
+   "id": "46048",
+   "lemma_1": "piṇḍapāta",
+   "pos": "masc",
+   "meaning_1": "alms food",
+   "meaning_2": "collection of alms"
+  },
+  "46392": {
+   "id": "46392",
+   "lemma_1": "pīti 1.1",
+   "pos": "fem",
+   "meaning_1": "delight; heartfelt joy; pleasure; feeling of love",
+   "meaning_2": "joy, delight, emotion"
+  },
+  "46519": {
+   "id": "46519",
+   "lemma_1": "puñña 1",
+   "pos": "nt",
+   "meaning_1": "merit; good deed; spiritual wealth",
+   "meaning_2": "merit, righteousness"
+  },
+  "46520": {
+   "id": "46520",
+   "lemma_1": "puñña 2",
+   "pos": "adj",
+   "meaning_1": "having merit; meritorious; auspicious; virtuous"
+  },
+  "47164": {
+   "id": "47164",
+   "lemma_1": "pūjā 2",
+   "pos": "fem",
+   "meaning_1": "honour; veneration; homage (from)",
+   "meaning_2": "veneration, homage"
+  },
+  "47165": {
+   "id": "47165",
+   "lemma_1": "pūjā 3",
+   "pos": "fem",
+   "meaning_1": "devotional offering (of)",
+   "meaning_2": "devotional offering"
+  },
+  "47646": {
+   "id": "47646",
+   "lemma_1": "phassa 1",
+   "pos": "masc",
+   "meaning_1": "sense contact; sense impingement; sense impression; sense experience",
+   "meaning_2": "touch, contact"
+  },
+  "47647": {
+   "id": "47647",
+   "lemma_1": "phassa 2",
+   "pos": "masc",
+   "meaning_1": "experience (of); coming into contact (with)"
+  },
+  "48511": {
+   "id": "48511",
+   "lemma_1": "buddha 1",
+   "pos": "masc",
+   "meaning_1": "Buddha; Awakened One",
+   "meaning_2": "who has attained enlightenment, Enlightened One"
+  },
+  "48512": {
+   "id": "48512",
+   "lemma_1": "buddha 2",
+   "pos": "pp",
+   "meaning_1": "awakened; woke up; understood",
+   "meaning_2": "known, understood, perceived"
+  },
+  "49139": {
+   "id": "49139",
+   "lemma_1": "bhagavant 1",
+   "pos": "masc",
+   "meaning_1": "Sublime One; Blessed One; Fortunate One; Auspicious One; epithet of the Buddha",
+   "meaning_2": "Buddha"
+  },
+  "49140": {
+   "id": "49140",
+   "lemma_1": "bhagavant 2",
+   "pos": "adj",
+   "meaning_2": "fortunate"
+  },
+  "49408": {
+   "id": "49408",
+   "lemma_1": "bhante",
+   "pos": "masc",
+   "meaning_1": "sir; sirs; lord; lords; venerable sir; venerable sirs; reverend; reverends",
+   "meaning_2": "Reverend Sir, O lord"
+  },
+  "49519": {
+   "id": "49519",
+   "lemma_1": "bhava 2",
+   "pos": "masc",
+   "meaning_1": "being; becoming; existence"
+  },
+  "49520": {
+   "id": "49520",
+   "lemma_1": "bhava 3",
+   "pos": "masc",
+   "meaning_1": "state of existence; form of becoming",
+   "meaning_2": "state of existence"
+  },
+  "49521": {
+   "id": "49521",
+   "lemma_1": "bhava 4",
+   "pos": "nt",
+   "meaning_1": "state of existence; form of becoming"
+  },
+  "49522": {
+   "id": "49522",
+   "lemma_1": "bhava 5",
+   "pos": "masc",
+   "meaning_1": "well-being; prosperity; development"
+  },
+  "49531": {
+   "id": "49531",
+   "lemma_1": "bhavataṇhā",
+   "pos": "fem",
+   "meaning_1": "craving for becoming; craving for existence; (or) craving (for something) to be",
+   "meaning_2": "craving for rebirth"
+  },
+  "49613": {
+   "id": "49613",
+   "lemma_1": "bhavāsava",
+   "pos": "masc",
+   "meaning_1": "effluent of becoming; effluent of being"
+  },
+  "49796": {
+   "id": "49796",
+   "lemma_1": "bhāvanā 1",
+   "pos": "fem",
+   "meaning_1": "developing; cultivating; meditating",
+   "meaning_2": "increase, development by means of thought, meditation"
+  },
+  "49797": {
+   "id": "49797",
+   "lemma_1": "bhāvanā 2",
+   "pos": "fem",
+   "meaning_1": "honour; reverence; status; reputation"
+  },
+  "49885": {
+   "id": "49885",
+   "lemma_1": "bhikkhu",
+   "pos": "masc",
+   "meaning_1": "monk; monastic; mendicant; fully ordained monk",
+   "meaning_2": "Buddhist monk"
+  },
+  "50495": {
+   "id": "50495",
+   "lemma_1": "magga 1",
+   "pos": "masc",
+   "meaning_1": "road; path; track; way",
+   "meaning_2": "path, road"
+  },
+  "50496": {
+   "id": "50496",
+   "lemma_1": "magga 2",
+   "pos": "masc",
+   "meaning_1": "way; means; method",
+   "meaning_2": "way"
+  },
+  "50497": {
+   "id": "50497",
+   "lemma_1": "magga 3",
+   "pos": "masc",
+   "meaning_1": "coat; layering"
+  },
+  "50498": {
+   "id": "50498",
+   "lemma_1": "magga 4",
+   "pos": "masc",
+   "meaning_1": "inlet; outlet; pipe"
+  },
+  "50499": {
+   "id": "50499",
+   "lemma_1": "magga 5",
+   "pos": "masc",
+   "meaning_1": "series; sequence; group"
+  },
+  "50500": {
+   "id": "50500",
+   "lemma_1": "magga 6",
+   "pos": "masc",
+   "meaning_2": "passage"
+  },
+  "50501": {
+   "id": "50501",
+   "lemma_1": "magga 7",
+   "pos": "nt",
+   "meaning_1": "road; path; track; way",
+   "meaning_2": "road; path; track"
+  },
+  "51729": {
+   "id": "51729",
+   "lemma_1": "mahāthera",
+   "pos": "masc",
+   "meaning_1": "great elder; monk of twenty years' standing"
+  },
+  "52955": {
+   "id": "52955",
+   "lemma_1": "muditā",
+   "pos": "fem",
+   "meaning_1": "happiness (for); appreciation; sympathetic joy",
+   "meaning_2": "sympathy in other's welfare"
+  },
+  "53212": {
+   "id": "53212",
+   "lemma_1": "mettā",
+   "pos": "fem",
+   "meaning_1": "goodwill (towards); friendliness (to); benevolence (for)",
+   "meaning_2": "amity, benevolence"
+  },
+  "53383": {
+   "id": "53383",
+   "lemma_1": "moha 1",
+   "pos": "masc",
+   "meaning_1": "illusion; delusion; misapprehension",
+   "meaning_2": "delusion"
+  },
+  "53384": {
+   "id": "53384",
+   "lemma_1": "moha 2",
+   "pos": "masc",
+   "meaning_1": "deception; deluding",
+   "meaning_2": "stupidity"
+  },
+  "55151": {
+   "id": "55151",
+   "lemma_1": "rūpa 1",
+   "pos": "nt",
+   "meaning_1": "matter; material thing; materiality; experience of material world; physical objects of consciousness; first of the five aggregates",
+   "meaning_2": "material composition"
+  },
+  "55152": {
+   "id": "55152",
+   "lemma_1": "rūpa 2",
+   "pos": "nt",
+   "meaning_1": "body; physical body; material bodily"
+  },
+  "55153": {
+   "id": "55153",
+   "lemma_1": "rūpa 3",
+   "pos": "nt",
+   "meaning_1": "(object of the eye) form; material form; shape; sight; appearance",
+   "meaning_2": "form, figure, image, object of the eye"
+  },
+  "55154": {
+   "id": "55154",
+   "lemma_1": "rūpa 4",
+   "pos": "adj",
+   "meaning_1": "of character; having nature of; of type; of kind; having the quality of; appearing as"
+  },
+  "55155": {
+   "id": "55155",
+   "lemma_1": "rūpa 5",
+   "pos": "adj",
+   "meaning_1": "as if; like someone"
+  },
+  "56100": {
+   "id": "56100",
+   "lemma_1": "lobha",
+   "pos": "masc",
+   "meaning_1": "greed; wanting; desire",
+   "meaning_2": "greed, covetousness"
+  },
+  "56768": {
+   "id": "56768",
+   "lemma_1": "saṅkhāra 1",
+   "pos": "masc",
+   "meaning_1": "intention; volitional formation; choice; karmic activity"
+  },
+  "56769": {
+   "id": "56769",
+   "lemma_1": "saṅkhāra 2",
+   "pos": "masc",
+   "meaning_1": "function; activity; process"
+  },
+  "56770": {
+   "id": "56770",
+   "lemma_1": "saṅkhāra 3",
+   "pos": "masc",
+   "meaning_1": "mental formation; mental activity; thought processes; fourth of the five aggregates",
+   "meaning_2": "mental coefficients, mental formations"
+  },
+  "56771": {
+   "id": "56771",
+   "lemma_1": "saṅkhāra 4",
+   "pos": "masc",
+   "meaning_1": "condition; conditioned thing; construction; fabrication; concoction",
+   "meaning_2": "essential condition, thing conditioned"
+  },
+  "56772": {
+   "id": "56772",
+   "lemma_1": "saṅkhāra 6",
+   "pos": "masc",
+   "meaning_1": "constituency; construction; condition; state"
+  },
+  "56989": {
+   "id": "56989",
+   "lemma_1": "saṅgha 1",
+   "pos": "masc",
+   "meaning_1": "community; fellowship; monastic order",
+   "meaning_2": "Buddhist clergy"
+  },
+  "56990": {
+   "id": "56990",
+   "lemma_1": "saṅgha 2",
+   "pos": "masc",
+   "meaning_1": "group; crowd; mass; multitude; collection; entourage",
+   "meaning_2": "multitude, assemblage"
+  },
+  "56992": {
+   "id": "56992",
+   "lemma_1": "saṅghakamma",
+   "pos": "nt",
+   "meaning_1": "(vinaya) legal action of the community",
+   "meaning_2": "act performed by a chapter of Buddhist monks"
+  },
+  "57054": {
+   "id": "57054",
+   "lemma_1": "saṅghāṭi 1",
+   "pos": "fem",
+   "meaning_1": "outer robe; double robe; patchwork robe",
+   "meaning_2": "upper robe of a Buddhist monk"
+  },
+  "57055": {
+   "id": "57055",
+   "lemma_1": "saṅghāṭi 2",
+   "pos": "fem",
+   "meaning_1": "outer cloth; outer cover; sheath"
+  },
+  "57393": {
+   "id": "57393",
+   "lemma_1": "saññā 1",
+   "pos": "fem",
+   "meaning_1": "perception; conception; recognition; third of the five aggregates",
+   "meaning_2": "sense, perception"
+  },
+  "57394": {
+   "id": "57394",
+   "lemma_1": "saññā 2",
+   "pos": "fem",
+   "meaning_1": "name; label; concept; idea; notion; impression; representation; symbol",
+   "meaning_2": "mark, name, recognition"
+  },
+  "57395": {
+   "id": "57395",
+   "lemma_1": "saññā 3",
+   "pos": "fem",
+   "meaning_1": "sign; signal; gesture",
+   "meaning_2": "gesture"
+  },
+  "57397": {
+   "id": "57397",
+   "lemma_1": "saññā 4",
+   "pos": "fem",
+   "meaning_1": "consciousness; awareness",
+   "meaning_2": "consciousness; awareness"
+  },
+  "57615": {
+   "id": "57615",
+   "lemma_1": "sati 1.1",
+   "pos": "fem",
+   "meaning_1": "memory; remembering; recollection; keeping in mind",
+   "meaning_2": "memory"
+  },
+  "57616": {
+   "id": "57616",
+   "lemma_1": "sati 1.2",
+   "pos": "fem",
+   "meaning_1": "mindfulness; presence; recollection; awareness",
+   "meaning_2": "mindfulness"
+  },
+  "57617": {
+   "id": "57617",
+   "lemma_1": "sati 2.1",
+   "pos": "prp",
+   "meaning_1": "when there is; when exists"
+  },
+  "58069": {
+   "id": "58069",
+   "lemma_1": "saddhā 1",
+   "pos": "fem",
+   "meaning_1": "faith; belief; trust (in)",
+   "meaning_2": "faith"
+  },
+  "58070": {
+   "id": "58070",
+   "lemma_1": "saddhā 2",
+   "pos": "fem",
+   "meaning_1": "confidence; assurance; conviction (in)"
+  },
+  "58071": {
+   "id": "58071",
+   "lemma_1": "saddhā 3",
+   "pos": "fem",
+   "meaning_1": "(romantic) devotion; love",
+   "meaning_2": "devotion"
+  },
+  "59177": {
+   "id": "59177",
+   "lemma_1": "samaṇa 1",
+   "pos": "masc",
+   "meaning_1": "ascetic; renunciant; holy man; monk; recluse",
+   "meaning_2": "recluse"
+  },
+  "59178": {
+   "id": "59178",
+   "lemma_1": "samaṇa 2",
+   "pos": "masc",
+   "meaning_1": "Ascetic; epithet of the Buddha"
+  },
+  "59623": {
+   "id": "59623",
+   "lemma_1": "samādhi 1",
+   "pos": "masc",
+   "meaning_1": "perfect peace of mind; stability of mind; stillness of mind; meditative composure",
+   "meaning_2": "meditation, one-pointedness of the mind"
+  },
+  "59624": {
+   "id": "59624",
+   "lemma_1": "samādhi 2",
+   "pos": "masc",
+   "meaning_1": "stability; stabilizer"
+  },
+  "59985": {
+   "id": "59985",
+   "lemma_1": "samudaya 1",
+   "pos": "masc",
+   "meaning_1": "source; origin; origination (of)",
+   "meaning_2": "rise, origin, produce"
+  },
+  "60788": {
+   "id": "60788",
+   "lemma_1": "sammā 1",
+   "pos": "ind",
+   "meaning_1": "completely; thoroughly; fully; totally",
+   "meaning_2": "thoroughly"
+  },
+  "60789": {
+   "id": "60789",
+   "lemma_1": "sammā 2",
+   "pos": "ind",
+   "meaning_1": "perfectly; rightly; correctly; properly",
+   "meaning_2": "properly, rightly"
+  },
+  "60790": {
+   "id": "60790",
+   "lemma_1": "sammā 3",
+   "pos": "ind",
+   "meaning_1": "proper; right; correct; perfect"
+  },
+  "60791": {
+   "id": "60791",
+   "lemma_1": "sammāājīva 1",
+   "pos": "masc",
+   "meaning_1": "correct livelihood; right mode of earning a living",
+   "meaning_2": "right means of livelihood"
+  },
+  "60792": {
+   "id": "60792",
+   "lemma_1": "sammāājīva 2",
+   "pos": "adj",
+   "meaning_1": "with correct livelihood; having right mode of earning a living"
+  },
+  "60793": {
+   "id": "60793",
+   "lemma_1": "sammākammanta 1",
+   "pos": "masc",
+   "meaning_1": "correct behaviour; wholesome conduct",
+   "meaning_2": "right conduct"
+  },
+  "60794": {
+   "id": "60794",
+   "lemma_1": "sammākammanta 2",
+   "pos": "adj",
+   "meaning_1": "with wholesome conduct; acting ethically"
+  },
+  "60799": {
+   "id": "60799",
+   "lemma_1": "sammādiṭṭhi 1",
+   "pos": "fem",
+   "meaning_1": "right view; correct outlook; correct belief",
+   "meaning_2": "right belief"
+  },
+  "60801": {
+   "id": "60801",
+   "lemma_1": "sammādiṭṭhi 2",
+   "pos": "adj",
+   "meaning_1": "having right view; with correct outlook; with correct belief"
+  },
+  "60835": {
+   "id": "60835",
+   "lemma_1": "sammāsaṅkappa 1",
+   "pos": "masc",
+   "meaning_1": "correct intention; right volition; proper thought",
+   "meaning_2": "right intention"
+  },
+  "60836": {
+   "id": "60836",
+   "lemma_1": "sammāsaṅkappa 2",
+   "pos": "adj",
+   "meaning_1": "with correct intention; having right volition; with proper thought"
+  },
+  "60837": {
+   "id": "60837",
+   "lemma_1": "sammāsati 1",
+   "pos": "fem",
+   "meaning_1": "right mindfulness; perfect presence; correct awareness",
+   "meaning_2": "right memory"
+  },
+  "60838": {
+   "id": "60838",
+   "lemma_1": "sammāsati 2",
+   "pos": "adj",
+   "meaning_1": "with correct present moment awareness; having perfect memory"
+  },
+  "60840": {
+   "id": "60840",
+   "lemma_1": "sammāsamādhi 1",
+   "pos": "masc",
+   "meaning_1": "perfect stability of mind; correct meditative composure",
+   "meaning_2": "right concentration"
+  },
+  "60841": {
+   "id": "60841",
+   "lemma_1": "sammāsamādhi 2",
+   "pos": "adj",
+   "meaning_1": "having perfect stability of mind; with correct meditative composure"
+  },
+  "60859": {
+   "id": "60859",
+   "lemma_1": "sammāvācā",
+   "pos": "fem",
+   "meaning_1": "correct speech",
+   "meaning_2": "right speech"
+  },
+  "60860": {
+   "id": "60860",
+   "lemma_1": "sammāvāyāma 1",
+   "pos": "masc",
+   "meaning_1": "correct effort; right striving"
+  },
+  "60861": {
+   "id": "60861",
+   "lemma_1": "sammāvāyāma 2",
+   "pos": "adj",
+   "meaning_1": "with correct effort; having right endeavour"
+  },
+  "61506": {
+   "id": "61506",
+   "lemma_1": "saḷāyatana 1",
+   "pos": "nt",
+   "meaning_1": "six sense fields; six sense spheres; i.e. eye and forms, ear and sounds, nose and smells, tongue and tastes, body and physical sensations, mind and mental phenomena",
+   "meaning_2": "six organs of sense viz. eye, ear, nose, tongue, body, and mind"
+  },
+  "61507": {
+   "id": "61507",
+   "lemma_1": "saḷāyatana 3",
+   "pos": "adj",
+   "meaning_1": "related to the six sense fields"
+  },
+  "61784": {
+   "id": "61784",
+   "lemma_1": "saṃsāra 1",
+   "pos": "masc",
+   "meaning_1": "wandering on; moving on continuously; transmigration; passing from one state of existence to another; stream of existence; cyclic existence",
+   "meaning_2": "faring on, transmigration"
+  },
+  "61785": {
+   "id": "61785",
+   "lemma_1": "saṃsāra 2",
+   "pos": "masc",
+   "meaning_1": "going back and forth"
+  },
+  "61786": {
+   "id": "61786",
+   "lemma_1": "saṃsāra 3",
+   "pos": "nt",
+   "meaning_1": "wandering on; moving on continuously; transmigration; passing from one state of existence to another; stream of existence; cyclic existence",
+   "meaning_2": "wandering on; moving on continuously; transmigration; passing from one state of existence to another; stream of existence; cyclic existence"
+  },
+  "62220": {
+   "id": "62220",
+   "lemma_1": "sādhu 1",
+   "pos": "adj",
+   "meaning_1": "good; pleasant; auspicious",
+   "meaning_2": "good, virtuous, profitable"
+  },
+  "62221": {
+   "id": "62221",
+   "lemma_1": "sādhu 2",
+   "pos": "ind",
+   "meaning_1": "well; thoroughly; clearly",
+   "meaning_2": "well, thoroughly"
+  },
+  "62222": {
+   "id": "62222",
+   "lemma_1": "sādhu 3",
+   "pos": "ind",
+   "meaning_1": "it is good (for); it would be good (if)"
+  },
+  "62223": {
+   "id": "62223",
+   "lemma_1": "sādhu 4",
+   "pos": "ind",
+   "meaning_1": "well said!; excellent!",
+   "meaning_2": "yes, alright"
+  },
+  "62224": {
+   "id": "62224",
+   "lemma_1": "sādhu 5",
+   "pos": "nt",
+   "meaning_1": "goodness; virtue; what is good"
+  },
+  "62325": {
+   "id": "62325",
+   "lemma_1": "sāmaṇera",
+   "pos": "masc",
+   "meaning_1": "novice; apprentice monk",
+   "meaning_2": "novice of a monk"
+  },
+  "62608": {
+   "id": "62608",
+   "lemma_1": "sāsana 3",
+   "pos": "nt",
+   "meaning_1": "message; letter",
+   "meaning_2": "message, letter"
+  },
+  "62609": {
+   "id": "62609",
+   "lemma_1": "sāsana 1",
+   "pos": "nt",
+   "meaning_1": "teaching; instruction",
+   "meaning_2": "teaching, doctrine"
+  },
+  "62610": {
+   "id": "62610",
+   "lemma_1": "sāsana 2",
+   "pos": "nt",
+   "meaning_1": "religion; monastic order",
+   "meaning_2": "order"
+  },
+  "63842": {
+   "id": "63842",
+   "lemma_1": "suttapiṭaka",
+   "pos": "nt",
+   "meaning_2": "portion of the Buddhist Scriptures containing discourses"
+  },
+  "66528": {
+   "id": "66528",
+   "lemma_1": "vassa 1.1",
+   "pos": "masc",
+   "meaning_1": "rain; downpour",
+   "meaning_2": "rain"
+  },
+  "66529": {
+   "id": "66529",
+   "lemma_1": "vassa 1.2",
+   "pos": "masc",
+   "meaning_1": "rainy season; monsoon"
+  },
+  "66530": {
+   "id": "66530",
+   "lemma_1": "vassa 1.3",
+   "pos": "nt",
+   "meaning_1": "year",
+   "meaning_2": "year"
+  },
+  "66531": {
+   "id": "66531",
+   "lemma_1": "vassa 1.4",
+   "pos": "masc",
+   "meaning_1": "(vinaya) years since monastic ordination; number of rains retreats completed"
+  },
+  "66532": {
+   "id": "66532",
+   "lemma_1": "vassa 1.5",
+   "pos": "masc",
+   "meaning_1": "rains retreat; three-month long retreat for monastics",
+   "meaning_2": "three month retreat for monastics; rains retreat"
+  },
+  "67454": {
+   "id": "67454",
+   "lemma_1": "vicikicchā",
+   "pos": "fem",
+   "meaning_1": "doubt; uncertainty; indecisiveness (about)",
+   "meaning_2": "doubt, uncertainty"
+  },
+  "67692": {
+   "id": "67692",
+   "lemma_1": "viññāṇa 1",
+   "pos": "nt",
+   "meaning_1": "awareness; consciousness; cognition; mind; fifth of the five aggregates",
+   "meaning_2": "animation, consciousness"
+  },
+  "67693": {
+   "id": "67693",
+   "lemma_1": "viññāṇa 2",
+   "pos": "nt",
+   "meaning_1": "knowing; understanding"
+  },
+  "68086": {
+   "id": "68086",
+   "lemma_1": "vinaya 1",
+   "pos": "masc",
+   "meaning_1": "discipline; training",
+   "meaning_2": "discipline"
+  },
+  "68087": {
+   "id": "68087",
+   "lemma_1": "vinaya 2",
+   "pos": "masc",
+   "meaning_1": "monastic law; code of monastic disciplinary rules",
+   "meaning_2": "code of monastic discipline"
+  },
+  "68088": {
+   "id": "68088",
+   "lemma_1": "vinaya 3",
+   "pos": "masc",
+   "meaning_1": "removal; dispelling (of)",
+   "meaning_2": "removal"
+  },
+  "68089": {
+   "id": "68089",
+   "lemma_1": "vinaya 4",
+   "pos": "masc",
+   "meaning_1": "settlement; judgement; verdict"
+  },
+  "68099": {
+   "id": "68099",
+   "lemma_1": "vinayapiṭaka",
+   "pos": "nt",
+   "meaning_1": "five books of monastic discipline",
+   "meaning_2": "code of discipline for the Buddhist monks"
+  },
+  "68377": {
+   "id": "68377",
+   "lemma_1": "vipassanā",
+   "pos": "fem",
+   "meaning_1": "insight; penetrating internal vision; introspection",
+   "meaning_2": "insight"
+  },
+  "68605": {
+   "id": "68605",
+   "lemma_1": "vibhavataṇhā",
+   "pos": "fem",
+   "meaning_1": "craving for nonexistence; craving for annihilation; (or) craving (for something) to not exist"
+  },
+  "68921": {
+   "id": "68921",
+   "lemma_1": "viriya",
+   "pos": "nt",
+   "meaning_1": "effort; energy; might; power",
+   "meaning_2": "energy"
+  },
+  "69685": {
+   "id": "69685",
+   "lemma_1": "vihāra 1",
+   "pos": "masc",
+   "meaning_1": "dwelling; residence; abode",
+   "meaning_2": "abode, dwelling place"
+  },
+  "69686": {
+   "id": "69686",
+   "lemma_1": "vihāra 2",
+   "pos": "masc",
+   "meaning_1": "monastery"
+  },
+  "69687": {
+   "id": "69687",
+   "lemma_1": "vihāra 3",
+   "pos": "masc",
+   "meaning_1": "mode of living; way of life; way to spend time; mode of existence",
+   "meaning_2": "mode of life, passing the time"
+  },
+  "69688": {
+   "id": "69688",
+   "lemma_1": "vihāra 4",
+   "pos": "masc",
+   "meaning_1": "meditation attainment; state of mind",
+   "meaning_2": "mode of life, passing the time"
+  },
+  "70238": {
+   "id": "70238",
+   "lemma_1": "vedanā 1",
+   "pos": "fem",
+   "meaning_1": "(pleasant, unpleasant or neutral) felt experience; feeling; feeling tone; hedonic tone; sensation (coming from six sense experience); second of the five aggregates",
+   "meaning_2": "sensation"
+  },
+  "70239": {
+   "id": "70239",
+   "lemma_1": "vedanā 2",
+   "pos": "fem",
+   "meaning_1": "pain",
+   "meaning_2": "pain"
+  },
+  "70260": {
+   "id": "70260",
+   "lemma_1": "vedanānupassanā",
+   "pos": "fem",
+   "meaning_1": "following felt experience; contemplating feeling tone",
+   "meaning_2": "contemplation of feeling"
+  },
+  "70737": {
+   "id": "70737",
+   "lemma_1": "vyāpāda",
+   "pos": "masc",
+   "meaning_1": "dislike; ill-will; hatred; hostility; enmity; malevolence (towards)",
+   "meaning_2": "ill-will, malevolence"
+  },
+  "71783": {
+   "id": "71783",
+   "lemma_1": "anicca 2",
+   "pos": "nt",
+   "meaning_1": "impermanence; inconstancy; instability; irregularity"
+  },
+  "72322": {
+   "id": "72322",
+   "lemma_1": "samaṇasaññā",
+   "pos": "fem",
+   "meaning_1": "perception for an ascetic; reflection for a monk"
+  },
+  "74546": {
+   "id": "74546",
+   "lemma_1": "sādhu 6",
+   "pos": "masc",
+   "meaning_1": "good person; moral man"
+  },
+  "75481": {
+   "id": "75481",
+   "lemma_1": "pūjā 1",
+   "pos": "fem",
+   "meaning_1": "veneration (of); homage (to); honouring"
+  },
+  "77329": {
+   "id": "77329",
+   "lemma_1": "dosa 2.5",
+   "pos": "masc",
+   "meaning_1": "accusation; blame; reproach"
+  },
+  "78420": {
+   "id": "78420",
+   "lemma_1": "paritta 1.3",
+   "pos": "pp",
+   "meaning_1": "limited; restricted; circumscribed"
+  },
+  "78658": {
+   "id": "78658",
+   "lemma_1": "buddharūpa 1",
+   "pos": "nt",
+   "meaning_1": "appearance of the Buddha; Buddha's form"
+  },
+  "78659": {
+   "id": "78659",
+   "lemma_1": "buddharūpa 2",
+   "pos": "nt",
+   "meaning_1": "Buddha image; statue of the Buddha"
+  },
+  "78716": {
+   "id": "78716",
+   "lemma_1": "saṅkhāra 5",
+   "pos": "adj",
+   "meaning_1": "having intention; with volition; having mental activity"
+  },
+  "78717": {
+   "id": "78717",
+   "lemma_1": "viññāṇa 3",
+   "pos": "adj",
+   "meaning_1": "with awareness; having consciousness"
+  },
+  "80438": {
+   "id": "80438",
+   "lemma_1": "magga 8",
+   "pos": "adj",
+   "meaning_1": "with a road; with a path",
+   "meaning_2": "road; path; track"
+  },
+  "80485": {
+   "id": "80485",
+   "lemma_1": "jhāna 4",
+   "pos": "nt",
+   "meaning_1": "thinking about; contemplating"
+  },
+  "80589": {
+   "id": "80589",
+   "lemma_1": "ovāda 2",
+   "pos": "masc",
+   "meaning_1": "order; command"
+  },
+  "80731": {
+   "id": "80731",
+   "lemma_1": "paritta 1.4",
+   "pos": "pp",
+   "meaning_1": "(of time or life) short; brief"
+  },
+  "80732": {
+   "id": "80732",
+   "lemma_1": "paritta 1.5",
+   "pos": "pp",
+   "meaning_1": "(of water) shallow"
+  },
+  "81278": {
+   "id": "81278",
+   "lemma_1": "sati 2.2",
+   "pos": "prp",
+   "meaning_1": "when there is; when there are; when (something) exists"
+  },
+  "82213": {
+   "id": "82213",
+   "lemma_1": "cārika 1",
+   "pos": "adj",
+   "meaning_1": "undergoing; in the process of; busy performing"
+  },
+  "83379": {
+   "id": "83379",
+   "lemma_1": "bhāvanā 4",
+   "pos": "fem",
+   "meaning_1": "meditation; state of mind"
+  },
+  "85889": {
+   "id": "85889",
+   "lemma_1": "cārika 2",
+   "pos": "adj",
+   "meaning_1": "walking; wandering; going about"
+  },
+  "86364": {
+   "id": "86364",
+   "lemma_1": "diṭṭhāsava",
+   "pos": "masc",
+   "meaning_2": "effluent of views; defilement of dogma"
+  },
+  "86469": {
+   "id": "86469",
+   "lemma_1": "vinaya 5",
+   "pos": "nt",
+   "meaning_1": "vinaya rule; precept"
+  },
+  "89068": {
+   "id": "89068",
+   "lemma_1": "pavāraṇā 3",
+   "pos": "fem",
+   "meaning_1": "refusing further food"
+  },
+  "89313": {
+   "id": "89313",
+   "lemma_1": "paritta 1.6",
+   "pos": "pp",
+   "meaning_1": "few; small amount of"
+  },
+  "89700": {
+   "id": "89700",
+   "lemma_1": "samudaya 2",
+   "pos": "masc",
+   "meaning_1": "arising; appearance (of)",
+   "meaning_2": "rise, origin, produce"
+  }
+ }
+}

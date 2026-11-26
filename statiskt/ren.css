@@ -1,0 +1,20 @@
+/* Tillägg till den gamla designen (stil.css och panel.css): bara det som behövs för SDO-ren 0.1. */
+.sortering[hidden] { display: none; }
+.sortknappar button { font: 0.85rem var(--sans); }
+.dpd-kalla { font: 0.8rem var(--sans); color: var(--dampad); margin: 0.6rem 0 0; }
+.dpd-kalla a { color: var(--dampad); }
+section.betydelse { margin-top: 1.5rem; }
+.kommentarer-ord { margin-top: 2rem; font-size: 0.95rem; border-left: 3px solid var(--ockra); padding-left: 1rem; }
+.kommentarer-ord blockquote { margin: 0.7rem 0; padding-left: 1rem; border-left: 2px solid var(--linje); color: var(--dampad); }
+.kommentarer-ord li { margin-top: 0.8rem; }
+.kommentarer-ord { overflow-wrap: anywhere; }
+@media print {
+  section.betydelse[hidden] { display: block !important; }
+  ol.betydelsevaljare { display: none; }
+}
+.antal-bet { font: 0.9rem var(--sans); color: var(--dampad); margin: 1.2rem 0 0; }
+ol.betydelsevaljare .rad { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0 0.7rem; padding: 0.6rem 0.5rem; border-left: 3px solid transparent; }
+ol.betydelsevaljare .rad .lemma a { color: var(--text); text-decoration: none; }
+ol.betydelsevaljare .rad .lemma a:hover { text-decoration: underline; }
+ol.betydelsevaljare .rad .svkort { grid-column: 2; }
+@media (max-width: 36rem) { ol.betydelsevaljare .rad { grid-template-columns: 1fr; } ol.betydelsevaljare .rad .svkort { grid-column: 1; } }

@@ -1,0 +1,11 @@
+# Arbetsfiler som inte hör hemma i det publika repot
+__pycache__/
+*.pyc
+.DS_Store
+kontroll/
+utkast/
+CLAUDE.md
+# Verktyg som bara fungerar i arbetsmappen (de läser prototypen och Google Docs-exporten bredvid)
+verktyg/hamta_fran_prototypen.py
+verktyg/jamfor_kalla.py
+verktyg/jamfor_prototyp.py
