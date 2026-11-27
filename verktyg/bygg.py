@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bygg SDO-ren 0.1 till en statisk webbplats i webb/, i SDO-prototypens gamla design.
+"""Bygg SDO-ren 0.2 till en statisk webbplats i webb/, i SDO-prototypens gamla design.
 
     python3 verktyg/bygg.py [datamapp] [utmapp]
 
@@ -8,6 +8,9 @@ Inga beroenden utöver PyYAML. Startsida med sortering, en sida per ord (ord/<id
 vanlig webbserver. Utseendet (stil.css, panel.css, typsnitt, logotyp) är prototypens.
 
 Fältet `nya` i datan visas inte: Claudes förslag har samma status som gruppens (beslut av Jayadhamma).
+
+Version 0.2 lägger till en diskussionsruta längst ned på varje ord- och kategorisida (se `diskussionsruta`).
+Rutan ändrar ingen data. Allt som kan behöva bytas (sidans adress, diskussionsrepot) står under "Diskussion" nedan.
 """
 import hashlib
 import html
@@ -23,8 +26,14 @@ from sdo import ROT, las_alla, normalisera
 
 e = html.escape
 VERSION = (ROT / 'version.txt').read_text(encoding='utf-8').strip()
-DATUM = '26 november 2026'
+DATUM = '27 november 2026'
 REPO = 'svenska-dhamma-ord/web-preview-1'
+
+# ---- Diskussion (0.2). Det här är den enda platsen där adresserna står.
+SAJT = 'https://svenska-dhamma-ord.github.io/web-preview-1/'   # sidans adress; diskussionslänkarna är absoluta
+DISK_WORKER = 'https://sdo-diskussioner.svenska-dhamma-ord.workers.dev'   # läser och skriver diskussionerna åt den inloggade
+DISK_REPO = 'svenska-dhamma-ord/1-privat'   # repot där trådarna ligger (privat: bara inbjudna ser dem)
+DISK_KATEGORI = 'kategori-2'   # kategorins slug i förifyllda länkar; Workerns ORD_KATEGORI ska vara samma kategori
 
 SPRAK = {'pi': 'Pali', 'sa': 'Sanskrit', 'en': 'Engelska', 'th': 'Thailändska', 'si': 'Singalesiska'}
 SPRAKORDNING = ['pi', 'sa', 'en', 'th', 'si']
@@ -322,6 +331,26 @@ def sida(titel, brod, upp='', beskrivning='', extra_js=()):
 '''
 
 
+def diskussionsruta(mapp, i, titel, kat):
+    """Rutan längst ned på en ord- eller kategorisida. Utan JavaScript (eller utan inloggning) finns två vanliga länkar
+    till GitHub. Titeln på tråden slutar med nyckeln `(ord:<id>)`, så att tråden hittas oavsett var den startades."""
+    nyckel = f'{"kategori" if kat else "ord"}:{i}'
+    sida = f'{SAJT}{mapp}/{i}.html'
+    vad = 'den här kategorin' if kat else 'det här ordet'
+    intro = f'Diskussion om {"kategorin" if kat else "ordet"} "{titel}".\nSida: {sida}\n\n'
+    ny = (f'https://github.com/{DISK_REPO}/discussions/new?category={DISK_KATEGORI}'
+          f'&title={quote(f"{titel} ({nyckel})")}&body={quote(intro)}')
+    sok = f'https://github.com/{DISK_REPO}/discussions?discussions_q={quote(chr(34) + nyckel + chr(34))}'
+    return (f'<section class="diskussion" id="diskussion" data-nyckel="{e(nyckel)}" data-titel="{e(titel)}" '
+            f'data-sida="{e(sida)}" data-worker="{e(DISK_WORKER)}" data-repo="{e(DISK_REPO.split("/")[1])}">'
+            f'<h2>Diskussion</h2>'
+            f'<div class="disk-app" aria-live="polite"></div>'
+            f'<p class="disk-lankar"><a href="{e(ny)}" rel="noopener">Diskutera {vad} på GitHub</a> · '
+            f'<a href="{e(sok)}" rel="noopener">Se tidigare diskussion på GitHub</a></p>'
+            f'<p class="disk-not">Diskussionen är för dem som är inbjudna, och man loggar in med sitt GitHub-konto. '
+            f'Ingen behöver svara. Sidan ändrar inga ord eller förslag.</p></section>')
+
+
 def ordsida(i, p, o, dpd, rubriker):
     fm, body = p['fm'], p['body']
     kat = fm['typ'] == 'kategori'
@@ -366,8 +395,10 @@ def ordsida(i, p, o, dpd, rubriker):
         ut.append(f'<h2>{len(bets)} betydelse{"r" if len(bets) > 1 else ""}</h2><ol class="betydelsevaljare">{rader}</ol>')
     if kat:
         ut.append(kommentarer(body, rubriker))
+    ut.append(diskussionsruta('kategorier' if kat else 'ord', i, o['huvud'], kat))
     ut.append('</div>')
-    return sida(f'{o["huvud"]} – Svenska Dhamma-Ord', ''.join(ut), '../', f'{o["huvud"]}: betydelser och svenska förslag')
+    return sida(f'{o["huvud"]} – Svenska Dhamma-Ord', ''.join(ut), '../', f'{o["huvud"]}: betydelser och svenska förslag',
+                ('diskussion.js',))
 
 
 def rad(i, p, o, upp=''):
@@ -433,6 +464,7 @@ def om(poster, dpd):
 <li>Förslag, nivåer och kategorier som de står i arbetsdokumentet, och de kommentarer ur dokumentet som Jayadhamma har sparat ({medkomm} poster har kommentarer).</li>
 <li>De flesta av DPD:s betydelser för de ord som finns i DPD, med förslagen på varje betydelse.</li>
 <li>Sortering (alfabetiskt, kategori och avsnitt, nivå, pali-ord) och sökning. Sökningen fungerar med och utan diakritiska tecken, och behandlar ṁ och ṃ som samma bokstav.</li>
+<li>Längst ned på varje ord- och kategorisida finns en ruta för diskussion. De som är inbjudna loggar in med sitt GitHub-konto och kan läsa och skriva där. Sidan ändrar inga ord eller förslag.</li>
 </ul>
 
 <h2>Källor</h2>

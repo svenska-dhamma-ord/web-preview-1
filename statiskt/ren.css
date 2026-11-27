@@ -18,3 +18,26 @@ ol.betydelsevaljare .rad .lemma a { color: var(--text); text-decoration: none; }
 ol.betydelsevaljare .rad .lemma a:hover { text-decoration: underline; }
 ol.betydelsevaljare .rad .svkort { grid-column: 2; }
 @media (max-width: 36rem) { ol.betydelsevaljare .rad { grid-template-columns: 1fr; } ol.betydelsevaljare .rad .svkort { grid-column: 1; } }
+
+/* Diskussionsrutan (0.2). Samma färger och typsnitt som resten av sidan. */
+.diskussion { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--linje); }
+.diskussion h2 { margin-top: 0; }
+.diskussion .disk-info, .diskussion .disk-not, .diskussion .disk-lankar { font: 0.9rem var(--sans); color: var(--dampad); }
+.diskussion .disk-not { margin-top: 0.4rem; }
+.diskussion .disk-lankar a { color: var(--skog); }
+.diskussion .disk-fel { color: var(--ockra); font: 0.9rem var(--sans); }
+.diskussion button { font: 0.9rem var(--sans); padding: 0.45rem 0.9rem; border: 1px solid var(--linje); border-radius: 4px; background: var(--yta); color: var(--text); cursor: pointer; }
+.diskussion button.disk-primar { border-color: var(--skog); color: var(--skog); }
+.diskussion button:disabled { opacity: 0.6; cursor: default; }
+.diskussion .disk-rad { margin: 0.4rem 0; font: 0.9rem var(--sans); display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.diskussion .disk-inlagg { margin: 1rem 0; padding: 0.7rem 0.9rem; background: var(--yta); border-radius: 4px; }
+.diskussion .disk-meta { margin: 0 0 0.3rem; font: 0.85rem var(--sans); color: var(--dampad); }
+.diskussion .disk-text { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.diskussion .disk-svar { margin: 0.8rem 0 0 1rem; border-left: 2px solid var(--linje); padding-left: 0.8rem; }
+.diskussion .disk-svar .disk-inlagg { background: transparent; padding: 0.3rem 0; margin: 0.5rem 0; }
+.diskussion .disk-form { display: grid; gap: 0.5rem; margin-top: 1rem; }
+.diskussion .disk-form label { display: grid; gap: 0.3rem; font: 0.9rem var(--sans); }
+.diskussion .disk-form textarea { font: 1rem var(--serif); padding: 0.5rem; background: var(--bakgrund); color: var(--text); border: 1px solid var(--linje); border-radius: 4px; width: 100%; box-sizing: border-box; }
+.diskussion .disk-form button { justify-self: start; }
+.diskussion .disk-status { font: 0.85rem var(--sans); color: var(--dampad); }
+@media print { .diskussion { display: none; } }

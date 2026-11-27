@@ -4,20 +4,21 @@ Ett svenskt ordförråd för Dhamma som en grupp munkar tar fram tillsammans.
 
 **Läs sidan:** https://svenska-dhamma-ord.github.io/web-preview-1/
 
-Det här är version 0.1, ett utkast. Sidan samlar förslagen från arbetsdokumentet i Google Docs på ett ställe, ordnade så att det är lätt att läsa, söka och jämföra:
+Det här är version 0.2, ett utkast. Sidan samlar förslagen från arbetsdokumentet i Google Docs på ett ställe, ordnade så att det är lätt att läsa, söka och jämföra:
 
 - Varje ord har sina betydelser (ur Digital Pāḷi Dictionary) och under varje betydelse gruppens förslag: förstahandsval, andrahandsval och idéer.
 - Där gruppen inte har något förslag står en översättning av DPD:s betydelse som utkast (de är inte särskilt märkta).
 - Orden går att sortera alfabetiskt, efter kategori och avsnitt, efter nivå och efter pāli-ord, och att söka i.
-- Kommentarerna ur dokumentet som sparats finns kvar under respektive ord.
+- Kommentarerna ur dokumentet som sparats finns kvar där de hörde hemma.
+- Längst ned på varje ord- och kategorisida finns en ruta för diskussion (ny i 0.2).
 
 ## Så deltar du
 
-Öppna fliken **Discussions** här på GitHub, läs det första inlägget och svara. Vill du skriva om ett visst ord, klistra in ordets adress (varje ord har en egen sida). Du behöver ett GitHub-konto för att skriva, men inte för att läsa.
+Längst ned på varje ordsida finns rutan **Diskussion**. Du loggar in med ditt GitHub-konto och kan läsa vad andra har skrivit om ordet, starta samtalet och svara. Diskussionerna är för dem som har blivit inbjudna, och ingen behöver svara: ett samtal får ligga hur länge som helst. Sidan ändrar inga ord eller förslag, utan är till för att prata om dem.
 
 ## Det här är inte med än
 
-Del II i arbetsdokumentet, vokabulärens övriga språk, uttal, språkdata, DPD:s flikar med grammatik och exempel, och sätt att diskutera direkt på sidan. De tas med i senare versioner, när gruppen har godkänt det.
+Del II i arbetsdokumentet, vokabulärens övriga språk, uttal, språkdata och DPD:s flikar med grammatik och exempel. De tas med i senare versioner, när gruppen har godkänt det.
 
 ## För den som vill bygga sidan själv
 

@@ -1,4 +1,4 @@
-"""Tester för SDO-ren 0.1. Kör: python3 -m unittest discover -s verktyg"""
+"""Tester för SDO-ren 0.2. Kör: python3 -m unittest discover -s verktyg"""
 import re
 import sys
 import tempfile
@@ -146,6 +146,56 @@ class Tester(unittest.TestCase):
         self.assertIn('<strong>MB</strong>', h)
         self.assertEqual(h.count('<li>'), 2)
         self.assertNotIn('<script', bygg.md('<script>x</script>'))
+
+    def test_diskussionsruta_pa_varje_ord_och_kategori(self):
+        from urllib.parse import quote
+        for f in self.sidor():
+            t = f.read_text(encoding='utf-8')
+            kat = f.parent.name == 'kategorier'
+            nyckel = f'{"kategori" if kat else "ord"}:{f.stem}'
+            self.assertEqual(t.count('id="diskussion"'), 1, f.name)
+            self.assertIn(f'data-nyckel="{nyckel}"', t, f.name)
+            self.assertIn(f'data-sida="{bygg.SAJT}{f.parent.name}/{f.name}"', t, f.name)
+            self.assertIn(f'https://github.com/{bygg.DISK_REPO}/discussions/new?category={bygg.DISK_KATEGORI}', t, f.name)
+            self.assertIn(quote(f'({nyckel})'), t, f.name)     # nyckeln står sist i titeln
+            self.assertIn('diskussion.js?v=', t, f.name)
+        # startsidan och Om-sidan har ingen ruta
+        for namn in ('index.html', 'om.html'):
+            self.assertNotIn('id="diskussion"', (self.ut / namn).read_text(encoding='utf-8'))
+
+    def test_diskussionsadresser_samlade_pa_ett_stalle(self):
+        # adresserna får bara stå i bygg.py (konstanterna) och i data-attributen, inte i andra skript
+        for f in (ROT / 'statiskt').glob('*.js'):
+            t = f.read_text(encoding='utf-8')
+            self.assertNotIn('workers.dev', t, f.name)
+            self.assertNotIn('1-privat', t, f.name)
+        self.assertTrue(bygg.SAJT.endswith('/'))
+
+    def test_diskussionen_ar_sakert_skriven(self):
+        js = (ROT / 'statiskt' / 'diskussion.js').read_text(encoding='utf-8')
+        self.assertNotIn('innerHTML', js)       # text från GitHub sätts bara med textContent
+        self.assertNotIn('document.write', js)
+        self.assertNotIn('eval(', js)
+        # inget skickas innan man loggar in: ingen fetch före ladda()
+        self.assertIn("if (!hamta()) return visaInloggning();", js)
+
+    def test_inga_personuppgifter_i_diskussionslankarna(self):
+        for f in self.sidor():
+            t = f.read_text(encoding='utf-8')
+            ruta = t[t.index('<section class="diskussion"'):t.index('</section>', t.index('<section class="diskussion"'))]
+            for ord_ in ('jayadhamma', 'Jayadhamma', 'gmail', 'noreply', '@'):
+                self.assertNotIn(ord_, ruta, f'{f.name}: {ord_}')
+
+    def test_ingen_redigering_eller_issue_pa_sidan(self):
+        for f in self.sidor() + [self.ut / 'index.html', self.ut / 'om.html']:
+            t = f.read_text(encoding='utf-8')
+            self.assertNotIn('issues/new', t, f.name)
+            self.assertNotIn('Gör en issue', t, f.name)
+            self.assertNotIn('Redigera', t, f.name)
+
+    def test_version(self):
+        self.assertEqual(bygg.VERSION, '0.2')
+        self.assertIn('SDO-ren 0.2', (self.ut / 'om.html').read_text(encoding='utf-8'))
 
 
 if __name__ == '__main__':
