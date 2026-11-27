@@ -159,6 +159,10 @@ class Tester(unittest.TestCase):
             self.assertIn(f'https://github.com/{bygg.DISK_REPO}/discussions/new?category={bygg.DISK_KATEGORI}', t, f.name)
             self.assertIn(quote(f'({nyckel})'), t, f.name)     # nyckeln står sist i titeln
             self.assertIn('diskussion.js?v=', t, f.name)
+        text = 'Diskussionen är för dem som är inbjudna, och man loggar in med sitt GitHub-konto. Ingen behöver svara. Sidan ändrar inga ord eller förslag. '
+        for f in self.sidor():
+            h = f.read_text(encoding='utf-8')
+            self.assertIn(text + '<a href="../diskussion.html">Klicka här för att få reda på hur du gör för att bli inbjuden och själv kunna kommentera.</a>', h, f.name)
         # startsidan och Om-sidan har ingen ruta
         for namn in ('index.html', 'om.html'):
             self.assertNotIn('id="diskussion"', (self.ut / namn).read_text(encoding='utf-8'))
@@ -170,6 +174,12 @@ class Tester(unittest.TestCase):
             self.assertNotIn('workers.dev', t, f.name)
             self.assertNotIn('1-privat', t, f.name)
         self.assertTrue(bygg.SAJT.endswith('/'))
+
+    def test_inbjudningssidan(self):
+        h = (self.ut / 'diskussion.html').read_text(encoding='utf-8')
+        self.assertIn('Så blir du inbjuden', h)
+        for ord_ in ('jayadhamma', 'Jayadhamma', 'Mantano', 'gmail', '@'):
+            self.assertNotIn(ord_, h)        # inga namn eller kontaktuppgifter på den publika sidan
 
     def test_diskussionen_ar_sakert_skriven(self):
         js = (ROT / 'statiskt' / 'diskussion.js').read_text(encoding='utf-8')
@@ -187,7 +197,7 @@ class Tester(unittest.TestCase):
                 self.assertNotIn(ord_, ruta, f'{f.name}: {ord_}')
 
     def test_ingen_redigering_eller_issue_pa_sidan(self):
-        for f in self.sidor() + [self.ut / 'index.html', self.ut / 'om.html']:
+        for f in self.sidor() + [self.ut / 'index.html', self.ut / 'om.html', self.ut / 'diskussion.html']:
             t = f.read_text(encoding='utf-8')
             self.assertNotIn('issues/new', t, f.name)
             self.assertNotIn('Gör en issue', t, f.name)

@@ -348,7 +348,8 @@ def diskussionsruta(mapp, i, titel, kat):
             f'<p class="disk-lankar"><a href="{e(ny)}" rel="noopener">Diskutera {vad} på GitHub</a> · '
             f'<a href="{e(sok)}" rel="noopener">Se tidigare diskussion på GitHub</a></p>'
             f'<p class="disk-not">Diskussionen är för dem som är inbjudna, och man loggar in med sitt GitHub-konto. '
-            f'Ingen behöver svara. Sidan ändrar inga ord eller förslag.</p></section>')
+            f'Ingen behöver svara. Sidan ändrar inga ord eller förslag. '
+            f'<a href="../diskussion.html">Klicka här för att få reda på hur du gör för att bli inbjuden och själv kunna kommentera.</a></p></section>')
 
 
 def ordsida(i, p, o, dpd, rubriker):
@@ -480,6 +481,27 @@ def om(poster, dpd):
     return sida('Om SDO', brod, '', 'Vad Svenska Dhamma-Ord är, vad som ingår i den här versionen och hur man deltar.')
 
 
+def inbjudan():
+    """Sidan som rutan länkar till: hur man blir inbjuden till diskussionen. Inga namn eller kontaktuppgifter."""
+    brod = f'''<div class="dok"><h1>Så deltar du i diskussionen</h1>
+<p>Under varje ord och kategori finns en ruta där man kan prata om just det ordet. Den är för dem som är inbjudna, och man loggar in med sitt GitHub-konto. Ingen behöver svara, och ett samtal får ligga hur länge som helst. Sidan ändrar inga ord eller förslag. Hela sidan går att läsa utan konto: det är bara diskussionen som kräver inbjudan.</p>
+
+<h2>Så blir du inbjuden</h2>
+<ol>
+<li>Skaffa ett GitHub-konto om du inte har ett. Det är gratis, på <a href="https://github.com/signup" rel="noopener">github.com</a>.</li>
+<li>Berätta ditt GitHub-användarnamn för gruppen, där ni brukar prata. Då bjuds du in till det privata diskussionsrepot.</li>
+<li>GitHub skickar en inbjudan till ditt konto, med e-post och under Notifications på github.com. Tryck <em>Accept invitation</em>. Det behövs bara en gång.</li>
+</ol>
+
+<h2>Så kommenterar du</h2>
+<ol>
+<li>Öppna ett ord och tryck <em>Logga in med GitHub</em> i rutan Diskussion längst ned.</li>
+<li>GitHub frågar om SDO-appen får åtkomst. Tryck <em>Authorize</em>. Frågan från GitHub är bred (den nämner privata repon), men appen används bara till diskussionen.</li>
+<li>Skriv ett inlägg, eller svara på någon annans.</li>
+</ol></div>'''
+    return sida('Så deltar du i diskussionen', brod, '', 'Hur du blir inbjuden till diskussionen på Svenska Dhamma-Ord och hur du kommenterar.')
+
+
 def sokdata(poster, o, dpd):
     ut = []
     for i, p in sorted(poster.items(), key=lambda kv: o[kv[0]]['alfa']):
@@ -518,7 +540,7 @@ def main():
     (ut / 'ord').mkdir()
     (ut / 'kategorier').mkdir()
     (ut / 'sok-data.js').write_text(sokdata(poster, o, dpd), encoding='utf-8')
-    sidor = {'index.html': hem(poster, o, ord_), 'om.html': om(poster, dpd)}
+    sidor = {'index.html': hem(poster, o, ord_), 'om.html': om(poster, dpd), 'diskussion.html': inbjudan()}
     for i, p in poster.items():
         mapp = 'kategorier' if p['fm']['typ'] == 'kategori' else 'ord'
         sidor[f'{mapp}/{i}.html'] = ordsida(i, p, o[i], dpd, rubriker)
